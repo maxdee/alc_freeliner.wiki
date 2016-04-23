@@ -1,11 +1,10 @@
-
 ### keys ###
 | key | parameter |
 |:---:|---|
 | `a` | animationMode |
 | `b` | renderMode |
 | `c` | placeCenter |
-| `d` | setShape |
+| `d` | breakLine |
 | `e` | enterpolator |
 | `f` | fillColor |
 | `g` | grid/size |
@@ -14,7 +13,7 @@
 | `j` | reverseMode |
 | `k` | strokeAlpha |
 | `l` | fillAlpha |
-| `m` | breakLine |
+| `m` | miscValue |
 | `n` | newItem |
 | `o` | rotation |
 | `p` | layer |
@@ -39,7 +38,7 @@
 | `%` | loadTemplate |
 | `>` | steps |
 | `?` | clearSeq |
- 
+
 ### ctrl keys ###
 | key | action |
 |:---:|---|
@@ -54,7 +53,8 @@
 | `ctrl+l` | loadLED |
 | `ctrl+m` | masking |
 | `ctrl+k` | showLEDmap |
- 
+| `ctrl+x` | swap |
+
 | v |  for : PersegmentRender | Description |
 |:---:|---|---|
 | `0` | AllSegments | Renders all segments |
@@ -64,7 +64,7 @@
 | `4` | FastRandomSegment | Render a different segment per frame |
 | `5` | SegmentBranch | Renders segment in branch level augmenting every beat |
 | `6` | RunThroughBranches | Render throught all the branch levels in one beat. |
- 
+
 | q |  for : Colorizers | Description |
 |:---:|---|---|
 | `0` | Colorizer | None |
@@ -110,7 +110,8 @@
 | `6` | DiameterInterpolator | Rotates with segments as diameter. |
 | `7` | RadiusInterpolator | Rotates with segments as Radius. |
 | `8` | SegmentOffsetInterpolator | Prototype thing that offsets the position according to segments X position. |
- 
+| `9` | OppositInterpolator | invert direction every segment |
+
 | d |  for : segmentPainter | Description |
 |:---:|---|---|
 | `0` | PointBrush | Adjust its size with `w`. |
@@ -123,13 +124,11 @@
 | `7` | sprinkle | ms paint grafiti style |
 | `8` | leaf | legalize it |
 | `9` | custom | Template custom shape, add template to geometryGroup and press `ctrl-d` to set as custom shape. |
- 
+
 | a |  for : BrushSegment | Description |
 |:---:|---|---|
 | `0` | BrusPainter | Place brush onto segment. Affected by `e`. |
-| `1` | TwoBrusher | Brushes in twice on segment in oposing directions. |
-| `2` | OpositeBrusher | Brushing direction alternates each segment. |
- 
+
 | a |  for : LineSegment | Description |
 |:---:|---|---|
 | `0` | FunLine | Makes a line between pointA and a position. |
@@ -138,29 +137,31 @@
 | `3` | TrainLine | Line that comes out of point A and exits through pointB |
 | `4` | Maypole | Draw a line from center to position. |
 | `5` | SegToSeg | Draws a line from a point on a segment to a point on a different segment. Affected by `e` |
- 
+| `6` | AlphaLine | modulates alpha channel, made for LEDs |
+
 | a |  for : GeometryRender | Description |
 |:---:|---|---|
 | `0` | Painter | Paints stuff |
 | `1` | Painter | Paints stuff |
- 
-| a |  for : TextLine | Description |
+
+| a |  for : TextRenderMode | Description |
 |:---:|---|---|
-| `0` | TextWritter | Simple way of displaying a segment's text |
- 
+| `0` | TextWritter | Fit a bunch of text on a segment |
+| `1` | ScrollingText | Scrolls text, acording to enterpolator |
+
 | a |  for : CircularSegment | Description |
 |:---:|---|---|
 | `0` | Elliptic | Makes a expanding circle with segment as final radius. |
- 
+
 | b |  for : RenderModes | Description |
 |:---:|---|---|
 | `0` | BrushSegment | Render mode for drawing with brushes |
 | `1` | LineSegment | Draw lines related to segments |
 | `2` | PersegmentRender | Things that render per each segment |
 | `3` | GeometryRender | RenderModes that involve all segments. |
-| `4` | TextLine | Stuff that draws text |
+| `4` | TextRenderMode | Stuff that draws text |
 | `5` | CircularSegment | Circles and stuff |
- 
+
 | h |  for : repetition | Description |
 |:---:|---|---|
 | `0` | linear | Linear movement |
@@ -173,7 +174,8 @@
 | `7` | fixed | fixed at 1.0 |
 | `8` | fixed | fixed at 0.5 |
 | `9` | fixed | fixed at 0.0 |
- 
+| `10` | EaseInOut | Linera eas in and out |
+
 | i |  for : Repeaters | Description |
 |:---:|---|---|
 | `0` | single | only draw template once |
@@ -182,7 +184,7 @@
 | `3` | ExpoSpaced | RenderMultiples but make em go faster |
 | `4` | TwoFull | Render twice in opposite directions |
 | `5` | TwoFull | Render twice in opposite directions |
- 
+
 | u |  for : EnablingModes | Description |
 |:---:|---|---|
 | `0` | Disabler | Never render |
@@ -192,4 +194,3 @@
 | `4` | SweepingEnabler | render per geometry from left to right |
 | `5` | SwoopingEnabler | render per geometry from right to left |
 | `6` | RandomEnabler | Maybe render |
- 
