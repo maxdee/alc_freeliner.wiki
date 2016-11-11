@@ -1,7 +1,7 @@
 Generated on 2016/11/10 with freeliner version 0.4.4
 ### keys ###
 | key | parameter | type | description | cmd |
-|:---:|---|---|---|
+|:---:|---|---|---|---|
 | `,` | showTags |1 |showTags of all groups |tools tags |
 | `-` | decrease |0 |Decrease value of selectedKey. |nope |
 | `.` | snapping |2 |enable/disable snapping or set the snapping distance |tools snap |
