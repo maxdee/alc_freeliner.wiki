@@ -10,19 +10,19 @@ Generated on 2016/11/10 with freeliner version 0.4.4
 | `=` | increase |action |Increase value of selectedKey. |nope |
 | `>` | play |on off |toggle auto loops and sequencer |seq play |
 | `?` | ??? |action |~:) |fl random |
-| `A` | selectAll |action |Select ALL the templates. |tp select * |
-| `B` | add |action |Toggle second template on all geometry with first template. |tp groupadd $ |
-| `C` | copy |action |Copy first selected template into second selected. |tp copy $ |
-| `D` | customShape |value |Set a template's customShape. |tp shape $ |
-| `I` | revMouseX |on off |Reverse the X axis of mouse, trust me its handy. |tools revx |
-| `L` | link |action |Link one template to an other unidirectionaly, used for meta freelining. |tp link $ |
-| `M` | mask |action |Generate mask for maskLayer, or set mask. |layer mask make |
-| `O` | open |action |Open stuff |fl open |
-| `Q` | quit |action |quit freeliner! |fl quit |
-| `R` | reset |action |Reset template. |tp reset $ |
-| `S` | save |action |Save stuff. |fl save |
-| `V` | paste |action |Paste copied template into selected template. |tp paste $ |
-| `X` | swap |action |Completely swap template tag, with `AB` A becomes B and B becomes A. |tp swap $ |
+| `ctrl-a` | selectAll |action |Select ALL the templates. |tp select * |
+| `ctrl-b` | add |action |Toggle second template on all geometry with first template. |tp groupadd $ |
+| `ctrl-c` | copy |action |Copy first selected template into second selected. |tp copy $ |
+| `ctrl-d` | customShape |value |Set a template's customShape. |tp shape $ |
+| `ctrl-i` | revMouseX |on off |Reverse the X axis of mouse, trust me its handy. |tools revx |
+| `ctrl-l` | link |action |Link one template to an other unidirectionaly, used for meta freelining. |tp link $ |
+| `ctrl-m` | mask |action |Generate mask for maskLayer, or set mask. |layer mask make |
+| `ctrl-o` | open |action |Open stuff |fl open |
+| `ctrl-q` | quit |action |quit freeliner! |fl quit |
+| `ctrl-r` | reset |action |Reset template. |tp reset $ |
+| `ctrl-s` | save |action |Save stuff. |fl save |
+| `ctrl-v` | paste |action |Paste copied template into selected template. |tp paste $ |
+| `ctrl-x` | swap |action |Completely swap template tag, with `AB` A becomes B and B becomes A. |tp swap $ |
 | `[` | fixedAngle |on off + value |enable/disable fixed angles for the mouse |tools angle |
 | `]` | fixedLength |on off + value |enable/disable fixed length for the mouse |tools ruler |
 | `^` | clear |action |clear sequencer |seq clear $ |
