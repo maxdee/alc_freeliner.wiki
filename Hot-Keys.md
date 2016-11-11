@@ -1,6 +1,6 @@
 Generated on 2016/11/10 with freeliner version 0.4.4
 ### keys ###
-| key | parameter | type | description | cmd (replace $ with ABC)|
+| key | parameter | type | description | cmd |
 |:---:|---|---|---|---|
 | `,` | showTags |on off |showTags of all groups | `tools tags` |
 | `-` | decrease |action |Decrease value of selectedKey. | `nope` |
