@@ -1,4 +1,4 @@
-Generated on 2016/11/10 with freeliner version 0.4.4
+Generated on 2017/3/1 with freeliner version 0.4.5
 ### keys ###
 | key | parameter | type | description | cmd |
 |:---:|---|---|---|---|
@@ -51,5 +51,6 @@ Generated on 2016/11/10 with freeliner version 0.4.4
 | `w` | strokeWeight |value |Stroke weight. | `tw $ w` |
 | `x` | beatMultiplier |value |Set how many beats the animation will take. | `tw $ x` |
 | `y` | tracers |value |Set tracer level for tracer layer. | `post tracers` |
+| `z` | looper |value |Set how many beats the loop will be. | `loop` |
 | `|` | enterText |on off |enable text entry, type text and press return | `text` |
  
