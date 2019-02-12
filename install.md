@@ -21,7 +21,18 @@ Launch Processing, and add inside Processing with the sketch/Import Library / Ad
 **OscP5 Video Websockets**
 
 Choose your working directory, for example : alc_freeliner-devel\freeliner_sketch
+
 Close Processing.
+
+Download and uncompress in your sketchbook directory **SimpleHTTP**.
+
+```
+wget https://diskordier.net/simpleHTTPServer/download/SimpleHTTPServer-6.zip
+unzip SimpleHTTPServer-6.zip
+cd SimpleHTTPServer-6
+mv -r SimpleHTTPServer ..\alc_freeliner-devel\freeliner_sketch\library
+```
+
 
 ## Windows
 
@@ -40,5 +51,8 @@ Launch Processing, and add inside Processing with the sketch/Import Library / Ad
 **OscP5 Video Websockets**
 
 Choose your working directory, for example : alc_freeliner-devel\freeliner_sketch
+
 Close Processing.
 
+Download and uncompress in your sketchbook directory **SimpleHTTP**.
+https://diskordier.net/simpleHTTPServer/download/SimpleHTTPServer-6.zip
