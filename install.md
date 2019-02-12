@@ -1,0 +1,21 @@
+### How-to install Aziz! Light! crew's Freeliner
+
+## Linux
+
+Make a directory for a!lcFreeliner, for example live, and download the last version from Github.
+
+```
+mkdir live
+cd live
+wget https://github.com/maxdee/alc_freeliner/archive/devel.zip
+unzip devel.zip
+```
+Download Processing and install
+
+```
+wget http://download.processing.org/processing-3.5.3-linux64.tgz
+tar -xvf processing-3.5.3-linux64.tgz
+```
+## Windows
+
+Make a directory for a!lcFreeliner, for example live, and download the last version from Github.
