@@ -17,12 +17,28 @@ wget http://download.processing.org/processing-3.5.3-linux64.tgz
 tar -xvf processing-3.5.3-linux64.tgz
 ```
 Launch Processing, and add inside Processing with the sketch/Import Library / Add library menu :
-**OscP5 **/ **Video **/ **Websockets**
+
+**OscP5 Video Websockets**
 
 Choose your working directory, for example : alc_freeliner-devel\freeliner_sketch
-
-
+Close Processing.
 
 ## Windows
 
-Make a directory for a!lcFreeliner, for example live, and download the last version from Github.
+Make a directory for a!lcFreeliner, for example live, and download the last version of a!lcFreeliner from Github.
+
+https://github.com/maxdee/alc_freeliner/archive/devel.zip
+
+Uncompress it into your live directory.
+
+Download and uncompress Processing into your live directory.
+
+https://processing.org/download/
+
+Launch Processing, and add inside Processing with the sketch/Import Library / Add library menu :
+
+**OscP5 Video Websockets**
+
+Choose your working directory, for example : alc_freeliner-devel\freeliner_sketch
+Close Processing.
+
