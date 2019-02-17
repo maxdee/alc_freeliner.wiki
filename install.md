@@ -54,5 +54,7 @@ Choose your working directory, for example : alc_freeliner-devel\freeliner_sketc
 
 Close Processing.
 
-Download and uncompress in your sketchbook directory **SimpleHTTP**.
+Download and uncompress in your sketchbook/Libraries directory **SimpleHTTP**.
 https://diskordier.net/simpleHTTPServer/download/SimpleHTTPServer-6.zip
+
+Done.
