@@ -46,11 +46,13 @@ Download and uncompress Processing into your live directory.
 
 https://processing.org/download/
 
-Launch Processing, and add inside Processing preferences with the sketch/Import Library / Add library menu :
+Launch Processing, choose your working directory, for example : alc_freeliner-devel\freeliner_sketch.
+Add libraries requested.
+Inside Processing preferences with the sketch/Import/Library / Add library menu :
 
 **OscP5 Video Websockets**
 
-Choose your working directory, for example : alc_freeliner-devel\freeliner_sketch
+
 
 Close Processing.
 
