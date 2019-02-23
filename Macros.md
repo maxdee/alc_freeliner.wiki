@@ -16,4 +16,4 @@ You can add line for each number, like this example :
 3= tw $ b 1, tw $ q 8
 ```
 
-All the coimmands can be find in this page :
+All the commands can be find in this page : https://github.com/maxdee/alc_freeliner/blob/devel/freeliner_sketch/data/doc/autodoc.md
