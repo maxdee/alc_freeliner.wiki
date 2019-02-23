@@ -41,7 +41,7 @@ The original file contains :
 #colormap colormap.png
 ```
 
-For example, you can delete '#' caracter on some lines to automaticaly open your last template and geometry work.
+For example, you can delete `#` caracter on some lines to automaticaly open your last template and geometry work.
 ```
 #add commands to run on startup
 # <- is a comment
