@@ -2,7 +2,7 @@
 
 ## Linux
 
-Make a directory for a!lcFreeliner, for example live, and download the last version from Github.
+Make a directory for a!lcFreeliner, for example `live`, and download the last version from Github.
 
 ```
 mkdir live
@@ -16,11 +16,11 @@ Download Processing and install
 wget http://download.processing.org/processing-3.5.3-linux64.tgz
 tar -xvf processing-3.5.3-linux64.tgz
 ```
-Launch Processing, and add inside Processing with the sketch/Import Library / Add library menu :
+Launch Processing, and add inside Processing with the `sketch/Import` Library / Add library menu :
 
 **OscP5 Video Websockets**
 
-Choose your working directory in the preferences of Processing, for example : alc_freeliner-devel\freeliner_sketch
+Choose your working directory in the preferences of Processing, for example : `alc_freeliner-devel\freeliner_sketch`
 
 Close Processing.
 
@@ -36,7 +36,7 @@ mv SimpleHTTPServer ..\alc_freeliner-devel\freeliner_sketch\library
 
 ## Windows
 
-Make a directory for a!lcFreeliner, for example live, and download the last version of a!lcFreeliner from Github.
+Make a directory for a!lcFreeliner, for example `live`, and download the last version of a!lcFreeliner from Github.
 
 https://github.com/maxdee/alc_freeliner/archive/devel.zip
 
@@ -46,7 +46,7 @@ Download and uncompress Processing into your live directory.
 
 https://processing.org/download/
 
-Launch Processing, choose your working directory, for example : alc_freeliner-devel\freeliner_sketch.
+Launch Processing, choose your working directory, for example : `alc_freeliner-devel\freeliner_sketch`.
 Add libraries requested.
 Inside Processing preferences with the sketch/Import/Library / Add library menu :
 
