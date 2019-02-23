@@ -19,7 +19,7 @@ You can add line for each number, like this example :
 ```
 4= fl save, fl quit
 ```
-Using the '4' key will save your work and quit ALC_Freeliner.
+Pressing `ctrl` and `4` key will save your work and quit Freeliner.
 
 All the commands can be find in this page : https://github.com/maxdee/alc_freeliner/blob/devel/freeliner_sketch/data/doc/autodoc.md
 
