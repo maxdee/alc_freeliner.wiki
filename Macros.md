@@ -1,4 +1,8 @@
-# Macros are used to automate stuff
+# startup and Macros files
+
+Macros are used to automate stuff, startup file permits you to add commands at startup.
+
+### Macros
 
 Macros are defined in the `macro` text file in the `data\userdata` directory.
 
@@ -18,3 +22,34 @@ You can add line for each number, like this example :
 Using the '4' key will save your work and quit ALC_Freeliner.
 
 All the commands can be find in this page : https://github.com/maxdee/alc_freeliner/blob/devel/freeliner_sketch/data/doc/autodoc.md
+
+### Startup
+
+Startup commands are defined in the `startup` text file in the `data\userdata` directory.
+
+The original file contains :
+
+```
+#add commands to run on startup
+# <- is a comment
+#tw A q 3
+#tw A f 8
+#geom load haha.xml
+#geom load
+#tp load
+#tp link BA
+#colormap colormap.png
+```
+
+For example, you can delete '#' caracter on some lines to automaticaly open your last template and geometry work.
+```
+#add commands to run on startup
+# <- is a comment
+#tw A q 3
+#tw A f 8
+#geom load haha.xml
+geom load
+tp load
+#tp link BA
+#colormap colormap.png
+```
