@@ -1,6 +1,6 @@
 # Macros are used to automate stuff
 
-Macros are defined in the macro text file in the _data\userdata_ directory.
+Macros are defined in the _macro _text file in the _data\userdata_ directory.
 
 The original file contains :
 ```
