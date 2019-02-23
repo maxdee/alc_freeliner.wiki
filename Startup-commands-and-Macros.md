@@ -1,4 +1,4 @@
-# startup and Macros files
+# Startup and Macros files
 
 Macros are used to automate stuff, startup file permits you to add commands at startup.
 
